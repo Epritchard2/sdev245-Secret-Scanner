@@ -37,3 +37,9 @@ The program also looks for private key headers and fields like `db_password`, `a
 ## Limitations
 
 The scanner only checks the text. It can't tell if a key works, so even the fake values in the samples show up. It can miss short passwords, values split across lines and formats it doesn't recognize. It skips symbolic links and .git folders and prints a warning if it can't read a file as UTF-8 text.
+
+## Video Demonstration
+
+[Watch the demonstration](demo.mp4)
+
+If the video doesn't play, click View raw to download it.

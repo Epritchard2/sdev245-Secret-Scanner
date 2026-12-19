@@ -1,0 +1,3 @@
+# Fake identifiers and an empty key header
+AKIAEXAMPLEEXAMPLEAB
+-----BEGIN RSA PRIVATE KEY-----

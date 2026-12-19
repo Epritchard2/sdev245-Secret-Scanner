@@ -1,0 +1,5 @@
+# Fictional values for the scanner demo
+host = "localhost"
+db_password = "DemoOnly!42"
+api_key = "sample-key-1234"
+token = "practice-token-987"
